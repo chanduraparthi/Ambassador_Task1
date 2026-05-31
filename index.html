@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER-X | The Future of Human Intelligence</title>
+    <meta name="description"
+        content="CYBER-X: A next-generation AI operating system interface and cybernetic ecosystem.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"></div>
+    <div id="cursor-outline"></div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="loader-logo">CYBER-X</div>
+            <div class="loader-text" id="loader-status">Initializing System...</div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="loader-text" style="font-size: 0.7rem; margin-top: 5px; opacity: 0.5;" id="loader-percent">0%
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">CYBER-X</a>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#terminal">Terminal</a></li>
+            <li><a href="#showcase">Project X</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn" style="padding: 10px 20px; font-size: 0.7rem;">Access System</button>
+    </nav>
+
+    <div class="grid-overlay"></div>
+    <div class="animated-grid"></div>
+
+    <div class="system-monitor">
+        <div class="monitor-item"><span class="label">TIME:</span> <span id="clock">00:00:00</span></div>
+        <div class="monitor-item"><span class="label">STATUS:</span> <span class="active">SYSTEM ACTIVE</span></div>
+        <div class="monitor-item"><span class="label">SYNC:</span> <span>STABLE</span></div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div id="particles-js"></div>
+            <div class="hero-content">
+                <div class="hero-illustration">
+                    <img src="assets/hero.png" alt="Cyber-X AI Core" class="floating">
+                </div>
+                <div class="glitch-wrapper">
+                    <h1 class="hero-title">CYBER-X</h1>
+                </div>
+                <p class="hero-subtitle">The Future of Human Intelligence</p>
+                <div class="hero-btns">
+                    <a href="#features" class="btn primary">Launch System</a>
+                    <a href="#showcase" class="btn">Explore Future</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features">
+            <div class="section-header">
+                <h2 class="section-title">Futuristic Features</h2>
+                <p style="color: var(--text-dim); max-width: 600px; margin: 0 auto;">Next-gen cybernetic protocols
+                    integrated into a single unified intelligence platform.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+                    <h3>Neural Security</h3>
+                    <p>Advanced cryptographic protocols powered by decentralized neural networks to prevent unauthorized
+                        access.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon"><i data-lucide="cpu"></i></div>
+                    <h3>Quantum AI</h3>
+                    <p>Harnessing quantum computing to process millions of neural connections in microseconds.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon"><i data-lucide="zap"></i></div>
+                    <h3>Nano-Automation</h3>
+                    <p>Self-optimizing routines that adapt to your workflow without manual intervention.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon"><i data-lucide="database"></i></div>
+                    <h3>Data Synthesis</h3>
+                    <p>Transforming raw information into actionable cyber-intelligence through multi-layer analysis.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon"><i data-lucide="unplug"></i></div>
+                    <h3>Cloud Interface</h3>
+                    <p>A seamless bridge between biological and digital data streams for real-time collaboration.</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon"><i data-lucide="activity"></i></div>
+                    <h3>System Vitals</h3>
+                    <p>Biometric monitoring and system health tracking integrated directly into the OS core.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Terminal -->
+        <section id="terminal">
+            <div class="section-header">
+                <h2 class="section-title">Network Status</h2>
+            </div>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                    </div>
+                    <div class="terminal-title">system@cyber-x: ~/root</div>
+                    <div></div>
+                </div>
+                <div class="terminal-body" id="terminal-output">
+                    <!-- Typing animation logic here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="99.9">0</span>
+                    <span class="stat-label">System Uptime</span>
+                    <div class="progress-line">
+                        <div class="progress-val" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5000">0</span>
+                    <span class="stat-label">AI Nodes Active</span>
+                    <div class="progress-line">
+                        <div class="progress-val" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1.5">0</span>
+                    <span class="stat-label">Petaflops Syncing</span>
+                    <div class="progress-line">
+                        <div class="progress-val" style="width: 60%"></div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-label">Human Linkage</span>
+                    <div class="progress-line">
+                        <div class="progress-val" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cyborg Showcase -->
+        <section id="showcase">
+            <div class="section-header">
+                <h2 class="section-title">Cybernetic Repository</h2>
+            </div>
+            <div class="showcase-slider">
+                <div class="showcase-item" data-tilt>
+                    <img src="assets/showcase1.png" alt="Cyborg 1">
+                    <div class="showcase-overlay">
+                        <h4>Aegis Unit-01</h4>
+                        <p>Experimental combat frame.</p>
+                    </div>
+                </div>
+                <div class="showcase-item" data-tilt>
+                    <img src="assets/showcase2.png" alt="Cyborg 2">
+                    <div class="showcase-overlay">
+                        <h4>Neural Hub-X</h4>
+                        <p>Central intelligence node.</p>
+                    </div>
+                </div>
+                <div class="showcase-item" data-tilt>
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop"
+                        alt="Cyborg 3">
+                    <div class="showcase-overlay">
+                        <h4>Spectre Prototype</h4>
+                        <p>Stealth-oriented digital entity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline / Roadmap -->
+        <section id="roadmap">
+            <div class="section-header">
+                <h2 class="section-title">The Evolution</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2025: Genesis</h3>
+                        <p>Initial neural synchronization protocols established. First AI-to-human interface prototype
+                            successful.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2027: Integration</h3>
+                        <p>Global deployment of decentralized processing nodes. 40% efficiency boost in cognitive
+                            computing.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2030: Ascendance</h3>
+                        <p>Full biological-digital symbiosis achieved. Human consciousness expands into the global data
+                            field.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="section-header">
+                <h2 class="section-title">Join the Future</h2>
+            </div>
+            <div class="contact-container">
+                <form id="cyber-form">
+                    <div class="form-group">
+                        <label>Neural Identity (Name)</label>
+                        <input type="text" placeholder="Enter your name..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contact Frequency (Email)</label>
+                        <input type="email" placeholder="Enter your email..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message Content</label>
+                        <textarea rows="5" placeholder="Transmit data..."></textarea>
+                    </div>
+                    <button type="submit" class="btn primary" style="width: 100%;">Transmit Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-socials">
+            <a href="#" class="social-link"><i data-lucide="github"></i></a>
+            <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-link"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 CYBER-X PROTOCOL. ALL RIGHTS RESERVED. [SYSTEM: ACTIVE]</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
